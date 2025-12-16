@@ -1,0 +1,74 @@
+.header {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.header__back-link {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.header__back-button {
+  background: #0070f3;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  color: #ffffff;
+  padding: 10px 24px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: #0066da;
+  }
+
+  &:active {
+    background: #0066da;
+  }
+}
+
+.post {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 32px;
+}
+
+.post__title {
+  margin: 0 0 16px 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.post__body {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.comments {
+  margin-top: 32px;
+}
+
+.comments__title {
+  margin: 0 0 20px 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
