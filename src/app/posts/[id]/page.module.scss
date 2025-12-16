@@ -21,14 +21,12 @@
   font-size: 16px;
   line-height: 1;
   cursor: pointer;
-  padding: 0;
+  padding: 10px 24px;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: all 0.2s;
-  color: #ffffff;
-  padding: 10px 24px;
   transition: all 0.3s ease;
+  color: #ffffff;
 
   &:hover {
     background: #0066da;
